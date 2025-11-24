@@ -1,0 +1,5 @@
+{
+  "name": "Windows 11 Simulator",
+  "description": "A web-based simulation of the Windows 11 desktop experience featuring window management, a functional Start Menu, basic apps (Notepad, Edge, Calculator), and an AI-powered Copilot integrated with the Gemini API.",
+  "requestFramePermissions": []
+}
